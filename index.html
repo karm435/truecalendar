@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrueCalendar: Sikh calendar for iPhone and iPad</title>
+  <meta name="description" content="TrueCalendar shows today's Mool Nanakshahi, Puratan Punjabi and lunar dates side by side, with tithi, moon phase and the eight pehars for Sri Amritsar.">
+  <meta name="theme-color" content="#0f1b36">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/icon-256.png" alt="" width="40" height="40">
+        <span>TrueCalendar</span>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Know the Sikh day</h1>
+          <p class="hero-lede">TrueCalendar puts today's Mool Nanakshahi, Puratan Punjabi and lunar dates side by side. It works out the tithi, the moon and the eight pehars for Sri Amritsar on your iPhone, and shows every time in your own time zone too.</p>
+          <!-- When the app is live, replace this paragraph with a link to its App Store page. -->
+          <p class="availability"><strong>Coming soon to the App Store</strong> for iPhone and iPad.</p>
+        </div>
+
+        <figure class="dial">
+          <svg viewBox="-62 0 524 400" role="img" aria-labelledby="dial-title dial-desc">
+            <title id="dial-title">The eight pehars of 20 Sawan 558</title>
+            <desc id="dial-desc">A 24-hour dial with noon at the top. Four day pehars run from sunrise at 5:52 morning to sunset at 7:20 evening, each 3 hours 22 minutes long. Four night pehars follow, each 2 hours 38 minutes. A marker at midday sits in the second day pehar.</desc>
+            <circle class="dial-track" cx="200" cy="200" r="158"/>
+            <path class="dial-arc day" style="--i:0" pathLength="1" d="M42.03 203.03A158 158 0 0 1 93.46 83.32"/>
+            <path class="dial-arc day current" style="--i:1" pathLength="1" d="M97.18 80.04A158 158 0 0 1 222.26 43.58"/>
+            <path class="dial-arc day" style="--i:2" pathLength="1" d="M227.16 44.35A158 158 0 0 1 334.86 117.68"/>
+            <path class="dial-arc day" style="--i:3" pathLength="1" d="M337.38 121.96A158 158 0 0 1 349.30 251.70"/>
+            <path class="dial-arc night" style="--i:4" pathLength="1" d="M347.60 256.36A158 158 0 0 1 282.32 334.86"/>
+            <path class="dial-arc night" style="--i:5" pathLength="1" d="M278.04 337.38A158 158 0 0 1 177.74 356.42"/>
+            <path class="dial-arc night" style="--i:6" pathLength="1" d="M172.84 355.65A158 158 0 0 1 83.32 306.54"/>
+            <path class="dial-arc night" style="--i:7" pathLength="1" d="M80.04 302.82A158 158 0 0 1 42.20 207.99"/>
+
+            <line class="dial-tick" x1="60.09" y1="204.89" x2="22.11" y2="206.21"/>
+            <text class="dial-label" x="4" y="200" text-anchor="end">Sunrise</text>
+            <text class="dial-label" x="4" y="217" text-anchor="end">5:52</text>
+
+            <line class="dial-tick" x1="331.56" y1="247.88" x2="367.27" y2="260.88"/>
+            <text class="dial-label" x="382" y="262">Sunset</text>
+            <text class="dial-label" x="382" y="279">7:20</text>
+
+            <circle class="dial-now" cx="200" cy="42" r="7"/>
+            <text class="dial-label" x="200" y="16" text-anchor="middle">Midday</text>
+
+            <text class="dial-day" x="200" y="210" text-anchor="middle">20</text>
+            <text class="dial-month" x="200" y="248" text-anchor="middle">Sawan</text>
+            <text class="dial-year" x="200" y="274" text-anchor="middle">Mool Nanakshahi 558</text>
+          </svg>
+          <figcaption>The eight pehars of 20 Sawan 558 at Sri Amritsar. Day pehars run 3 h 22 min and night pehars 2 h 38 min. The marker sits at midday, in the second day pehar.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="reckonings" aria-labelledby="reckonings-title">
+      <div class="wrap">
+        <h2 id="reckonings-title">One day, three calendars</h2>
+        <p class="section-intro">Each calendar keeps its own rules, and TrueCalendar labels every date with the calendar it belongs to. Here is Mangalvaar, 20 Sawan 558, in all three.</p>
+        <dl class="reckoning-list">
+          <div class="reckoning" style="--season: var(--brass)">
+            <dt>Mool Nanakshahi</dt>
+            <dd>
+              <span class="date">20 Sawan 558</span>
+              <span class="rule">A solar calendar with fixed month lengths. The day begins at midnight.</span>
+            </dd>
+          </div>
+          <div class="reckoning" style="--season: var(--saffron)">
+            <dt>Puratan Punjabi</dt>
+            <dd>
+              <span class="date">20 Sawan, Bikrami Sammat 2083</span>
+              <span class="rule">A sidereal solar calendar counted in Bikrami years. The day begins at sunrise.</span>
+            </dd>
+          </div>
+          <div class="reckoning" style="--season: var(--violet)">
+            <dt>Lunar</dt>
+            <dd>
+              <span class="date">Sawan Vadi 6</span>
+              <span class="rule">The waning half of the month, on Chhath. Sattmi begins at 10:04 in the evening, Sri Amritsar time.</span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="screens" aria-labelledby="screens-title">
+      <div class="wrap">
+        <h2 id="screens-title">Inside the app</h2>
+      </div>
+      <ul class="screen-strip">
+        <li>
+          <img src="assets/screens/today.jpg" width="560" height="1216" loading="lazy" alt="The Today screen showing 20 Sawan, Mool Nanakshahi 558, the Puratan Punjabi date and a waning moon at 70 percent.">
+          <p>Today's three dates and the moon.</p>
+        </li>
+        <li>
+          <img src="assets/screens/calendar.jpg" width="560" height="1216" loading="lazy" alt="The month of Sawan 558 with day 20 selected and markers on Sangrand and the moon phases.">
+          <p>The month, with Sangrand and moon phases marked.</p>
+        </li>
+        <li>
+          <img src="assets/screens/day-detail.jpg" width="560" height="1216" loading="lazy" alt="Details for 20 Sawan, listing the tithi transition and next moon phase in Sri Amritsar and local time.">
+          <p>Any day in detail, in Sri Amritsar and local time.</p>
+        </li>
+        <li>
+          <img src="assets/screens/learn.jpg" width="560" height="1216" loading="lazy" alt="The Learn screen listing Twelve months, Six seasons, Thiti and the Moon, Seven days and more.">
+          <p>Readings on months, seasons, tithi and pehars.</p>
+        </li>
+        <li>
+          <img src="assets/screens/today-gurmukhi.jpg" width="560" height="1216" loading="lazy" alt="The Today screen in Gurmukhi script.">
+          <p>The same day in Gurmukhi.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 id="features-title">Also in TrueCalendar</h2>
+        <div class="feature-grid">
+          <div>
+            <h3>Reminders you choose</h3>
+            <p>Get a notification for Nanakshahi month beginnings, Puratan Sangrand, Gurpurabs and historical observances, Massia and Pooranmashi, principal moon phases, Amrit Vela, Rehras or Sohila. Turn on only the ones you want.</p>
+          </div>
+          <div>
+            <h3>Widgets</h3>
+            <p>Keep today's Sikh date on your Home Screen in three sizes, or on your Lock Screen.</p>
+          </div>
+          <div>
+            <h3>Your script</h3>
+            <p>Read the whole app in Gurmukhi, Shahmukhi or English, with optional English guidance alongside.</p>
+            <p class="scripts">
+              <span lang="pa-Guru">ਸਾਵਣ</span>
+              <span lang="en">Sawan</span>
+              <span lang="pnb-Arab" dir="rtl">ساون</span>
+            </p>
+          </div>
+          <div>
+            <h3>Shortcuts</h3>
+            <p>Shortcuts actions return today's Nanakshahi or Puratan date, the current tithi, the next Massia or Pooranmashi, the next observance, Amrit Vela at Sri Amritsar and the current pehar.</p>
+          </div>
+          <div>
+            <h3>Learn as you go</h3>
+            <p>Short readings on Barah Maha, the six seasons, tithi and the moon, the seven days, the pehars and Amrit Vela, each linked to its sources.</p>
+          </div>
+          <div>
+            <h3>Sources you can check</h3>
+            <p>Settings lists the calculation method and every source the app relies on, with its review status.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise" aria-label="Privacy">
+      <div class="wrap">
+        <p>Nothing you do in TrueCalendar leaves your device. There are no accounts, ads or analytics.</p>
+        <a href="privacy.html">Read the privacy policy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Karmafy Apps</span>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
